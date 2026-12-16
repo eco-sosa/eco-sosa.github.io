@@ -83,6 +83,14 @@ I earned my Ph.D. in Earth System Science, with a concentration in Natural Resou
 
 My dissertation focused on how marine grazers — like Caribbean King Crabs and long-spined sea urchins — can help reduce algae and enhance coral restoration success in the Florida Keys. I integrate field ecology, mariculture, ecological modeling, and social survey methods to understand which strategies work best, and how to communicate their value to the public and managers.
 
+![](images/crab-in-hand.jpg){.section-image style="width: 260px; height: 260px; object-fit: cover; border-radius: 12px; margin: 0 0 1em 2em; box-shadow: 0 6px 20px rgba(0,0,0,0.1); float: right;" fig-alt="Caribbean king crab held in hand"}
+
+**New publication:** Our paper on quarry-based mariculture of the herbivorous Caribbean king crab, a way to raise more grazers in support of coral reef restoration, is now out in *Aquaculture Reports* ([Sosa et al., 2027](https://doi.org/10.1016/j.aqrep.2026.103930)).
+
+**Recent talk:** In November 2026 I presented *Is Grazer Stocking Worth It? Linking Simulated Reef Recovery to Public Willingness to Pay* to the Disturbance and Conservation Collaborative (DACC) of Florida's Coral Reef Resilience Program. [Watch the recording →](https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/view)
+
+<div style="clear: both;"></div>
+
 ### Beyond the Dissertation
 
 [![Everglades Research](images/everglades.PNG){.section-image style="width: 100%; max-width: 500px; height: 250px; object-fit: cover; border-radius: 12px; margin: 1.5em auto; display: block; box-shadow: 0 6px 20px rgba(0,0,0,0.1); float: right; margin-left: 2em; cursor: pointer; transition: transform 0.3s ease;"}](https://b797e412-2757-4f33-af72-a0f87d5b59ea.usrfiles.com/ugd/d45609_d489ae3e21024e3da5e8024227993854.pdf)
