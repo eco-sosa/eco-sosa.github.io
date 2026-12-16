@@ -1,5 +1,7 @@
 ---
 title: "Brandon Sosa"
+pagetitle: "About"
+description: "About Brandon Sosa, a Cuban-American marine ecologist at Florida International University working to optimize coral reef restoration."
 image: images/profile.jpg
 about:
   template: jolla

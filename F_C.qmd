@@ -1,5 +1,7 @@
 ---
 title: "Collaborators & Funding"
+pagetitle: "Collaborators & Funding"
+description: "Partners and funders supporting the coral reef restoration and marine ecology research of Brandon Sosa."
 ---
 
 Grateful for the support and partnerships that make this research possible.

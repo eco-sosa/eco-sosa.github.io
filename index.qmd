@@ -1,6 +1,34 @@
 ---
 title: "Brandon Sosa"
 subtitle: "Postdoctoral Associate, Florida International University"
+pagetitle: "Brandon Sosa | Marine Ecologist, Coral Reef Restoration"
+title-prefix: ""
+description: "Brandon Sosa is a marine ecologist and postdoctoral associate at Florida International University working on coral reef restoration, marine grazers, and ecosystem valuation in the Florida Keys."
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Brandon Sosa",
+      "url": "https://eco-sosa.github.io/Brandon-Sosa.github.io/",
+      "image": "https://eco-sosa.github.io/Brandon-Sosa.github.io/images/profile.jpg",
+      "jobTitle": "Postdoctoral Associate",
+      "worksFor": {"@type": "Organization", "name": "Florida International University"},
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Florida International University"},
+        {"@type": "CollegeOrUniversity", "name": "Purdue University"}
+      ],
+      "knowsAbout": ["Coral reef restoration", "Marine ecology", "Marine grazers", "Ecosystem service valuation", "Florida Keys"],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=dnuocMsAAAAJ",
+        "https://github.com/eco-sosa",
+        "https://linkedin.com/in/bsos",
+        "https://bsky.app/profile/eco-sosa.bsky.social",
+        "https://instagram.com/eco.sosa"
+      ]
+    }
+    </script>
 image: images/profile.jpg
 about:
   template: trestles

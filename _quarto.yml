@@ -6,6 +6,10 @@ filters:
 website:
   site-url: https://eco-sosa.github.io/Brandon-Sosa.github.io/
   title: "Brandon Sosa"
+  description: "Brandon Sosa, marine ecologist and postdoctoral associate at Florida International University, studying coral reef restoration, marine grazers, and the economic value of reef ecosystems in the Florida Keys."
+  image: images/profile.jpg
+  open-graph: true
+  twitter-card: true
   google-analytics: "G-NLG7BJ8PY8"
   favicon: images/favicon.ico
   navbar:
