@@ -16,6 +16,16 @@ Here are some science communication projections I had to privilege to collobrate
 
 ---
 
+#### DACC Presentation (November 2026)
+
+*Is Grazer Stocking Worth It? Linking Simulated Reef Recovery to Public Willingness to Pay*, presented to the Disturbance and Conservation Collaborative (DACC) of Florida's Coral Reef Resilience Program.
+
+<iframe src="https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/preview" width="100%" height="450" allow="autoplay" allowfullscreen style="border: 0; border-radius: 8px;"></iframe>
+
+[Open the recording in Google Drive →](https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/view)
+
+---
+
 ::: {layout-ncol=2}
 
 {{< video https://youtu.be/YRDebP3ltZw width="100%" height="300" >}}
