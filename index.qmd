@@ -11,8 +11,8 @@ include-in-header:
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Brandon Sosa",
-      "url": "https://eco-sosa.github.io/Brandon-Sosa.github.io/",
-      "image": "https://eco-sosa.github.io/Brandon-Sosa.github.io/images/profile.jpg",
+      "url": "https://eco-sosa.github.io/",
+      "image": "https://eco-sosa.github.io/images/profile.jpg",
       "jobTitle": "Postdoctoral Associate",
       "worksFor": {"@type": "Organization", "name": "Florida International University"},
       "alumniOf": [

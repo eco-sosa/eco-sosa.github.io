@@ -4,7 +4,7 @@ project:
 filters:
   - fontawesome
 website:
-  site-url: https://eco-sosa.github.io/Brandon-Sosa.github.io/
+  site-url: https://eco-sosa.github.io/
   title: "Brandon Sosa"
   description: "Brandon Sosa, marine ecologist and postdoctoral associate at Florida International University, studying coral reef restoration, marine grazers, and the economic value of reef ecosystems in the Florida Keys."
   image: images/profile.jpg
