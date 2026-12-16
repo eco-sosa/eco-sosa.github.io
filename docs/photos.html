@@ -380,8 +380,21 @@ gtag('config', 'G-NLG7BJ8PY8', { 'anonymize_ip': true});
 <section id="dacc-presentation-november-2026" class="level4">
 <h4 class="anchored" data-anchor-id="dacc-presentation-november-2026">DACC Presentation (November 2026)</h4>
 <p><em>Is Grazer Stocking Worth It? Linking Simulated Reef Recovery to Public Willingness to Pay</em>, presented to the Disturbance and Conservation Collaborative (DACC) of Florida’s Coral Reef Resilience Program.</p>
-<iframe src="https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/preview" width="100%" height="450" allow="autoplay" allowfullscreen="" style="border: 0; border-radius: 8px;">
-</iframe>
+<div id="dacc-video" role="button" tabindex="0" aria-label="Play DACC presentation recording" style="position: relative; width: 100%; height: 450px; cursor: pointer; border-radius: 8px; overflow: hidden; background: #000 url('images/dacc_cover.jpg') center / contain no-repeat;">
+<div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; border-radius: 50%; background: rgba(0,0,0,0.65); display: flex; align-items: center; justify-content: center;">
+<pre><code>&lt;div style="width: 0; height: 0; border-left: 26px solid #fff; border-top: 16px solid transparent; border-bottom: 16px solid transparent; margin-left: 6px;"&gt;&lt;/div&gt;</code></pre>
+</div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('dacc-video');
+  function play() {
+    box.outerHTML = '<iframe src="https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/preview" width="100%" height="450" allow="autoplay" allowfullscreen style="border: 0; border-radius: 8px;"></iframe>';
+  }
+  box.addEventListener('click', play);
+  box.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
+})();
+</script>
 <p><a href="https://drive.google.com/file/d/1HPILmjwFXIcbE7TLIvB_ubol2BEvM7iY/view">Open the recording in Google Drive →</a></p>
 <hr>
 <div class="quarto-layout-panel" data-layout-ncol="2">
